@@ -2,3 +2,6 @@ allowBuilds:
   "@swc/core": true
   esbuild: false
 autoInstallPeers: false
+
+overrides:
+  "@swc/cli>minimatch": ^11.0.8
